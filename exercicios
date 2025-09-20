@@ -1,0 +1,21 @@
+- Configurar o live server
+- Baixar o VSCode
+- Faça uma tela de cadastro simples
+  - titulo
+  - input email
+  - input senha
+  - botao cadastro
+  - aceito os termos de uso com label e checkbox conectados
+
+- Uma tela de noticia
+  - titulo
+  - subtitulo
+  - paragrafo
+
+- Uma tela de cadastro
+  - nome completo
+  - sobrenome
+  - email
+  - confirmação de e-mail
+  - aceito os termos de uso
+  - botao cadastrar
